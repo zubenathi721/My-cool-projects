@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Product Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading">
+        <div class="loader"></div>
+        <p>Loading...</p>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h1>MyShop</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Welcome to My Electronics Shop!</h2>
+            <p>We have the best products for you</p>
+            <button class="shop-btn">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <h2>Our Products</h2>
+        <div class="product-grid">
+            
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="samsung_level_smart_headphones_2.jpg" alt="Product 1">
+                </div>
+                <div class="product-info">
+                    <h3>Wireless Headphones</h3>
+                    <p class="price">R500</p>
+                    <p>Great sound quality</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="watch.jpg" alt="Product 2">
+                </div>
+                <div class="product-info">
+                    <h3>Samsung smart watch</h3>
+                    <p class="price">R2600</p>
+                    <p>Latest smart and waterproof watch</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="galaxy z flip.jpg" alt="Product 3"  width="300">
+                </div>
+                <div class="product-info">
+                    <h3>Glaxy-z-flip</h3>
+                    <p class="price">R15000</p>
+                    <p>The Foldable smart phone</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="microwave.jpg" alt="Product 4">
+                </div>
+                <div class="product-info">
+                    <h3>23L Microwave</h3>
+                    <p class="price">R1200</p>
+                    <p>Warm your food smart</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="kettle.jpg" alt="Product 5">
+                </div>
+                <div class="product-info">
+                    <h3>Kettle</h3>
+                    <p class="price">R600</p>
+                    <p>Make your kitchen look smart</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="air-fryer.jpg" alt="Product 6">
+                </div>
+                <div class="product-info">
+                    <h3>Air-fryer</h3>
+                    <p class="price">R1900</p>
+                    <p>Innovate your kitchen.</p>
+                    <button>Add to Cart</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 My ElectronicsShop. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple loading animation hide
+        window.addEventListener('load', function() {
+            setTimeout(function() {
+                document.querySelector('.loading').style.display = 'none';
+            }, 2000);
+        });
+    </script>
+</body>
+</html>
